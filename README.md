@@ -3,7 +3,7 @@
 Automatic boot resistance switching for ISP repair workflows, controlled by the
 AutoBoot Controller Windows app over USB.
 
-![AutoBoot Controller desktop app showing connection status, Auto and Manual test controls, attempt counter, progress, and activity log]([landing/public/assets/image.png](https://autoboot-box.vercel.app/assets/image.png))
+![AutoBoot Controller desktop app showing connection status, Auto and Manual test controls, attempt counter, progress, and activity log](https://autoboot-box.vercel.app/assets/image.png)
 
 ## Download the Windows app
 
